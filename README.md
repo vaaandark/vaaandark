@@ -1,20 +1,29 @@
-### Hi there 👋
+<h1 align="center">Hi there, I'm vaaandark 👋</h1>
 
-I'm vandark(vaaandark, nack).
+<p align="center">
+  <a href="https://vaaandark.top/"><img alt="Blog" src="https://img.shields.io/badge/Blog-vaaandark.top-0ea5e9?style=flat-square&logo=hugo&logoColor=white"></a>
+  <a href="mailto:vaaandark@outlook.com"><img alt="Email" src="https://img.shields.io/badge/Email-vaaandark%40outlook.com-0ea5e9?style=flat-square"></a>
+  <a href="https://twitter.com/vaaandark"><img alt="X / Twitter" src="https://img.shields.io/badge/X-@vaaandark-0ea5e9?style=flat-square&logo=x&logoColor=white"></a>
+  <a href="https://space.bilibili.com/415417692"><img alt="Bilibili" src="https://img.shields.io/badge/Bilibili-415417692-0ea5e9?style=flat-square&logo=bilibili&logoColor=white"></a>
+</p>
 
-I'm now working on [TKE](https://www.tencentcloud.com/products/tke) in @Tencent.
+I'm **Wenda Zhang** (`vaaandark` / `nack`), a Computer Science student at Huazhong University of Science and Technology (HUST), currently working on [TKE](https://www.tencentcloud.com/products/tke) at [Tencent Cloud](https://www.tencentcloud.com/).
 
-I'm a student majoring in Computer Science at Huazhong University of Science and Technology. My site is https://vaaandark.top/.
+- 🔭 Building runtime and distributed systems on TKE
+- 🌱 Currently diving into Kubernetes, eBPF and Rust
+- ⚽ Football fan — both playing and watching
+- 📝 Writing notes at [vaaandark.top](https://vaaandark.top/)
+- 📫 Reach me at [vaaandark@outlook.com](mailto:vaaandark@outlook.com)
 
-[![My Skills](https://skillicons.dev/icons?i=rust,c,python,lua,bash,vim,linux)](https://skillicons.dev)
+## 🛠 Tech Stack
 
-Here are some ideas to get you started:
+<img src="https://skillicons.dev/icons?i=rust,c,cpp,python,go,lua,bash,linux,vim,git,docker,kubernetes&perline=12" alt="Tech stack" />
 
-- 🔭 My major is data science and big data technology
-- 🌱 I’m currently learning k8s and ebpf
-- 📫 How to reach me: vaaandark@outlook.com
-- ⚽️ I love and enjoy football
-- 😄 Pronouns: He / Him
-<!-- - ⚡ Fun fact: ... -->
+## 📈 GitHub Stats
 
-[![vaaandark's Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vaaandark&count_private=true&exclude_repo=vaaandark.github.io,sruttle,socker)](https://github.com/anuraghazra/github-readme-stats)
+<p align="center">
+  <img height="170" src="./profile/stats.svg" alt="vaaandark's GitHub stats" />
+  <img height="170" src="./profile/top-langs.svg" alt="vaaandark's top languages" />
+</p>
+
+<p align="center"><i>Keep it simple and stupid 🚀</i></p>
