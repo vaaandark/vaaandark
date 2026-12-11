@@ -7,10 +7,10 @@
   <a href="https://space.bilibili.com/415417692"><img alt="Bilibili" src="https://img.shields.io/badge/Bilibili-415417692-0ea5e9?style=flat-square&logo=bilibili&logoColor=white"></a>
 </p>
 
-I'm **Wenda Zhang** (`vaaandark` / `nack`), a Computer Science student at Huazhong University of Science and Technology (HUST), currently working on [TKE](https://www.tencentcloud.com/products/tke) at [Tencent Cloud](https://www.tencentcloud.com/).
+I'm **Wenda Zhang** (`vaaandark` / `nack`), a Computer Science student at Huazhong University of Science and Technology (HUST), currently building agent infrastructure on the Agent Runtime team at [Tencent Cloud](https://www.tencentcloud.com/).
 
-- 🔭 Building runtime and distributed systems on TKE
-- 🌱 Currently diving into Kubernetes, eBPF and Rust
+- 🔭 Working on [Tencent Cloud Agent Runtime](https://github.com/TencentCloudAgentRuntime) — agentic infra for running autonomous agents at scale
+- 🌱 Currently diving into sandboxing, Kubernetes, eBPF and Rust
 - ⚽ Football fan — both playing and watching
 - 📝 Writing notes at [vaaandark.top](https://vaaandark.top/)
 - 📫 Reach me at [vaaandark@outlook.com](mailto:vaaandark@outlook.com)
